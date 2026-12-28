@@ -19,7 +19,7 @@ Unmask QR is made by Steven Debruyn, an independent developer in Belgium.
 
 ## What is stored on your device
 
-Only your settings: the chosen language, whether domain age is looked up automatically, and whether you have seen the introduction. Scanned codes and results are not saved. Deleting the app removes these settings.
+Only your settings: the chosen language, whether domain age and the security certificate are checked automatically, and whether you have seen the introduction. Scanned codes and results are not saved. Deleting the app removes these settings.
 
 ## When your device connects to the internet
 
@@ -31,7 +31,7 @@ The services below receive the data described, and, as with any internet connect
 | The registry gives no date | The domain name | crt.sh, a search service for public certificate logs |
 | A `.eu` domain | The domain name | EURid, the `.eu` registry (whois.eurid.eu) |
 | You tap “Unpack redirect” | The full address of the link | The website in the link, and the websites it forwards to. No cookies are sent |
-| You tap “Show security certificate” | A secure connection to the site name only; no page is requested | The website concerned |
+| Checking the security certificate of an https link (automatic by default, can be turned off under About; then only when you tap) | A secure connection to the site name only; no page is requested | The website concerned |
 | You tap the company check for a French site | A request for the site's pages, then the company number found there | The website concerned and BODACC, the French official gazette (bodacc-datadila.opendatasoft.com) |
 | You tap a link such as Trustpilot, Whois (who.is), Internet Archive, VirusTotal, EURid or “Open” | The address shown | Your browser or the app that opens it |
 

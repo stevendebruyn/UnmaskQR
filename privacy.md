@@ -15,7 +15,7 @@ Unmask QR is made by Steven Debruyn, an independent developer in Belgium.
 
 - **Camera:** used only to read QR codes. Images are processed on your device and are not stored or sent anywhere.
 - **Photos:** when you choose a photo or screenshot, the app receives only that image and reads the code in it on your device. It has no access to the rest of your library.
-- **Clipboard:** a link is read from the clipboard only when you tap the paste button. A value is written to it only when you tap a copy button.
+- **Clipboard:** a link, or on a Mac an image, is read from the clipboard only when you paste it. A value is written to it only when you tap a copy button.
 
 ## What is stored on your device
 
@@ -31,8 +31,9 @@ The services below receive the data described, and, as with any internet connect
 | The registry gives no date | The domain name | crt.sh, a search service for public certificate logs |
 | A `.eu` domain | The domain name | EURid, the `.eu` registry (whois.eurid.eu) |
 | You tap “Unpack redirect” | The full address of the link | The website in the link, and the websites it forwards to. No cookies are sent |
+| You tap “Show security certificate” | A secure connection to the site name only; no page is requested | The website concerned |
 | You tap the company check for a French site | A request for the site's pages, then the company number found there | The website concerned and BODACC, the French official gazette (bodacc-datadila.opendatasoft.com) |
-| You tap a link such as Trustpilot, EURid or “Open” | The address shown | Your browser or the app that opens it |
+| You tap a link such as Trustpilot, Whois (who.is), Internet Archive, VirusTotal, EURid or “Open” | The address shown | Your browser or the app that opens it |
 
 These services handle the data under their own privacy policies.
 
